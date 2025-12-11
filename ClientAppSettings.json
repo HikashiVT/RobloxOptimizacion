@@ -1,0 +1,30 @@
+
+ {
+    "_comment1": "FPS y render optimizados",
+    "DFIntTaskSchedulerTargetFps": 90,
+    "DFFlagDebugRenderShadows": false,
+    "DFFlagDebugRenderingSetQualityLevel": false,
+    "DFIntShadowMapQuality": 0,
+    "DFIntRenderQualityLevel": 1,
+    "DFIntTextureQualityOverride": 1,
+    "DFIntMaxViewDistance": 1000,
+    "DFIntGraphicsMode": 1,
+    "DFIntSSAAEnabled": 0,
+    "DFIntQualityLevel": 1,
+    "_comment2": "Optimización de streaming y efectos",
+    "DFFlagFastFlagReduceNonEssentialEffects": true,
+    "DFFlagFastFlagOptimizeLighting": true,
+    "DFFlagFastFlagDisableMotionBlur": true,
+    "DFFlagFastFlagReduceShadowsForPerformance": true,
+    "DFFlagFastFlagLowQualityParticles": true,
+    "DFFlagFastFlagSkipAmbientOcclusion": true,
+    "DFFlagFastFlagEnableStreamingMinigameOptimizations": true,
+    "DFFlagFastFlagEnableStreamingPerformanceImprovements": true,
+    "DFFlagFastFlagEnableMeshStreaming": true,
+    "DFFlagFastFlagReduceWaterReflections": true,
+    "DFFlagFastFlagEnableGPUInstancing": true,
+    "_comment3": "RAM y memoria",
+    "DFIntMaxMemoryUsageMB": 6096,
+    "DFIntMaxTextureMemoryMB": 3048
+}
+
